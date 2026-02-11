@@ -1,0 +1,26 @@
+{
+  "name": "south-florida-bitcoin-meetups",
+  "version": "1.0.0",
+  "description": "A unified calendar for South Florida Bitcoin meetups",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "keywords": ["bitcoin", "meetup", "calendar", "south florida"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@heroicons/react": "^2.0.18",
+    "@headlessui/react": "^2.0.6",
+    "lucide-react": "^0.263.1",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "date-fns": "^2.30.0",
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
